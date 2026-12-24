@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   stream:
-    runs-on: ${{ vars.RUNNER_LABEL || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 360
 
     steps:
